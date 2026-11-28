@@ -2890,10 +2890,91 @@
           "text": "Hosanna in the highest strains\nThe Church on earth can raise;\nThe highest heavens, in which He reigns\nShall give Him nobler praise. Amen"
         }
       ]
+    },
+    {
+      "title": "The King Shall Come When Morning Dawns",
+      "number": "210",
+      "type": "Hymn",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "The King shall come when morning dawns\nAnd light triumphant breaks,\nWhen beauty gilds the eastern hills,\nAnd life to joy awakes."
+        },
+        {
+          "verse": 2,
+          "text": "Not, as of old a Little Child\nTo bear and fight and die,\nBut crowned with glory like the sun,\nThat lights the morning sky."
+        },
+        {
+          "verse": 3,
+          "text": "The King shall come when morning dawns\nAnd earth's dark night is past,\nO haste the rising of the morn,\nThe day that e'er shall last."
+        },
+        {
+          "verse": 4,
+          "text": "And let the endless bliss begin\nBy weary saints foretold,\nWhen right shall triumph over wrong,\nAnd truth shall be extolled."
+        },
+        {
+          "verse": 5,
+          "text": "Not to oppress, but summon men,\nTheir truest life to find,\nIn love God sent His Son to save,\nNot to condemn mankind."
+        },
+        {
+          "verse": 6,
+          "text": "He shall come in all His glory\nAnd light and beauty brings,\nHail Christ the Lord, Your people pray,\nCome quickly, King of Kings. Amen"
+        }
+      ]
+    },
+    {
+      "title": "The Lord Will Come And Not Be Slow",
+      "number": "211",
+      "type": "Hymn",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "The Lord will come, and not be slow,\nHis footsteps cannot err;\nBefore Him, righteousness shall go,\nHis royal harbinger."
+        },
+        {
+          "verse": 2,
+          "text": "Truth from the earth, like to a flower,\nShall bud and blossom then;\nAnd justice, from her heavenly bower,\nLooks down on mortal men."
+        },
+        {
+          "verse": 3,
+          "text": "Rise, Lord, to judge the earth in might,\nThis wicked earth redress;\nFor You are He, Who shall by right\nThe nations all possess."
+        },
+        {
+          "verse": 4,
+          "text": "The nations all whom You have made\nShall come and all shall frame\nTo bow them low before You, Lord,\nAnd glorify Your name."
+        },
+        {
+          "verse": 5,
+          "text": "For great are You, and wonders great\nBy Your strong hand are done:\nYou in Your everlasting seat\nRemains our God alone."
+        }
+      ]
+    },
+    {
+      "title": "Christians Awake, Salute The Happy Morn",
+      "number": "221",
+      "type": "Hymn",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "Christians awake, salute the happy morn,\nWhereon the Saviour of the world was born.\nRise to adore the mystery of love\nWhich hosts of angels chanted from above\nWith them the joyful tidings first begun\nOf God Incarnate and the Virgin's Son."
+        },
+        {
+          "verse": 2,
+          "text": "Then to the watchful shepherds it was told,\nWho heard th' angelic herald's voice, “Behold\nI bring good tidings of a Saviour's birth,\nTo you, and all nations upon the earth.\nThis day has God fulfilled His promised word,\nThis day is born a Saviour, Christ the Lord”"
+        },
+        {
+          "verse": 3,
+          "text": "He spoke and straightway the celestial choir\nIn hymns of joy, unknown before conspire.\nThe praises of redeeming love they sang\nAnd heaven's orb with alleluias rang\nGod's highest glory was their anthem still\nPeace on the earth and unto men, goodwill."
+        },
+        {
+          "verse": 4,
+          "text": "Oh may we keep and ponder in our mind,\nGod's wondrous love in saving lost mankind.\nChrist that was born upon this joyful day\nFrom the poor manger, to His bitter cross.\nTread in His steps, assisted by His grace\nTill man's first heavenly state again takes place. Amen"
+        }
+      ]
     }
   ],
   "summary": {
-    "total_hymns": 111,
+    "total_hymns": 114,
     "sources": [
       "Untitled_presentation.pptx",
       "2nd_Untitled_presentation.pptx",
