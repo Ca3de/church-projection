@@ -2971,10 +2971,38 @@
           "text": "Oh may we keep and ponder in our mind,\nGod's wondrous love in saving lost mankind.\nChrist that was born upon this joyful day\nFrom the poor manger, to His bitter cross.\nTread in His steps, assisted by His grace\nTill man's first heavenly state again takes place. Amen"
         }
       ]
+    },
+    {
+      "title": "I Need You Every Hour",
+      "number": "847",
+      "type": "Hymn",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "I need You every hour Most gracious Lord,\nNo tender voice but Yours can peace afford"
+        },
+        {
+          "verse": 2,
+          "text": "I need You every hour O Lord stay nearby,\nTemptations lose their power when You are near by"
+        },
+        {
+          "verse": 3,
+          "text": "I need You every hour teach me Your will\nAnd Your rich promises in me fulfill."
+        },
+        {
+          "verse": 4,
+          "text": "I need You every hour in joy or pain\nCome quickly and abide, or life is vain"
+        },
+        {
+          "verse": 5,
+          "text": "I need You every hour, Most Holy One\nO make me Yours indeed Lord, Blessed Son"
+        }
+      ],
+      "refrain": "I need You O I need You,\nevery hour I need You\nO bless me now, my Saviour,\nI come to You."
     }
   ],
   "summary": {
-    "total_hymns": 114,
+    "total_hymns": 115,
     "sources": [
       "Untitled_presentation.pptx",
       "2nd_Untitled_presentation.pptx",
