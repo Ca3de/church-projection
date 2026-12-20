@@ -3189,10 +3189,37 @@
           "text": "Yeee ooo (2x)\nPeregede la o ye o (2x)\nOdun, Odun yi a y’abo\nOdun, Odun yi a sanre fun wa\nOdun, Odun yi a mi rin gidi\nPeregede la o ye (4x)"
         }
       ]
+    },
+    {
+      "title": "We Wish You A Merry Christmas",
+      "number": null,
+      "type": "Carol",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "We wish you a merry Christmas,\nWe wish you a merry Christmas,\nWe wish you a merry Christmas,\nAnd a happy New Year.\nGood tidings we bring to you and your kin;\nGood tidings for Christmas and a happy New Year."
+        },
+        {
+          "verse": 2,
+          "text": "Oh, bring us some figgy pudding,\nOh, bring us some figgy pudding,\nOh, bring us some figgy pudding,\nAnd bring it right here.\nGood tidings we bring to you and your kin;\nGood tidings for Christmas and a happy New Year."
+        },
+        {
+          "verse": 3,
+          "text": "We won’t go until we get some,\nWe won’t go until we get some,\nWe won’t go until we get some,\nSo bring it right here."
+        },
+        {
+          "verse": 4,
+          "text": "We all like our figgy pudding,\nWe all like our figgy pudding,\nWe all like our figgy pudding,\nWith all its good cheer.\nGood tidings we bring to you and your kin;\nGood tidings for Christmas and a happy New Year."
+        },
+        {
+          "verse": 5,
+          "text": "We wish you a merry Christmas,\nWe wish you a merry Christmas,\nWe wish you a merry Christmas,\nAnd a happy New Year."
+        }
+      ]
     }
   ],
   "summary": {
-    "total_hymns": 122,
+    "total_hymns": 123,
     "sources": [
       "Untitled_presentation.pptx",
       "2nd_Untitled_presentation.pptx",
