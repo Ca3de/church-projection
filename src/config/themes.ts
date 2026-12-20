@@ -21,6 +21,8 @@ export interface Theme {
   };
   icon?: string;
   animation?: AnimationConfig;
+  /** Wording for the welcome screen while this theme is on */
+  welcome?: { heading: string; line?: string };
 }
 
 export const themes: Theme[] = [
@@ -56,6 +58,26 @@ export const themes: Theme[] = [
       type: 'snow',
       intensity: 'normal',
     },
+  },
+  {
+    id: 'carol-night',
+    name: 'Carol Night',
+    description: 'The star over Bethlehem, falling snow',
+    colors: {
+      primary: '#e8c36a',
+      secondary: '#a4243b',
+      background: '#040a1c',
+      backgroundEnd: '#0c1b3d',
+      text: '#fdf9ee',
+      textMuted: 'rgba(253, 249, 238, 0.65)',
+      accent: '#f2d48b',
+    },
+    icon: '⭐',
+    animation: {
+      type: 'carol-night',
+      intensity: 'normal',
+    },
+    welcome: { heading: 'Christmas Carol Service', line: 'O come, let us adore Him' },
   },
   {
     id: 'advent',

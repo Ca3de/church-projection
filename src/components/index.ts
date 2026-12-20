@@ -7,6 +7,7 @@ export { ThemeSelector } from './ThemeSelector';
 export { LiturgyDisplay } from './LiturgyDisplay';
 export { QuickDisplay } from './QuickDisplay';
 export { QuickActions } from './QuickActions';
+export { WelcomeDisplay } from './WelcomeDisplay';
 export { OBSOverlay, sendToOBSOverlay, clearOBSOverlay } from './OBSOverlay';
 export { OBSStandalone } from './OBSStandalone';
 export { HymnManager } from './HymnManager';

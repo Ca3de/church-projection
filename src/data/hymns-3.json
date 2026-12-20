@@ -2999,10 +2999,157 @@
         }
       ],
       "refrain": "I need You O I need You,\nevery hour I need You\nO bless me now, my Saviour,\nI come to You."
+    },
+    {
+      "title": "Rejoice, The Lord Is King (4 Verses)",
+      "number": null,
+      "type": "Carol",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "Rejoice, the Lord is King:\nYour Lord and King adore!\nRejoice, give thanks and sing,\nAnd triumph evermore.\nLift up your heart,\nLift up your voice!\nRejoice, again I say, rejoice!"
+        },
+        {
+          "verse": 2,
+          "text": "Jesus, the Savior, reigns,\nThe God of truth and love;\nWhen He has purged our stains,\nHe took his seat above;\nLift up your heart,\nLift up your voice!\nRejoice, again I say, rejoice!"
+        },
+        {
+          "verse": 3,
+          "text": "His kingdom cannot fail,\nHe rules o'er earth and heav'n;\nThe keys of death and hell\nAre to our Jesus giv'n:\nLift up your heart,\nLift up your voice!\nRejoice, again I say, rejoice!"
+        },
+        {
+          "verse": 4,
+          "text": "Rejoice in glorious hope!\nOur Lord and judge shall come\nAnd take His servants up\nTo their eternal home:\nLift up your heart,\nLift up your voice!\nRejoice, again I say, rejoice!"
+        }
+      ]
+    },
+    {
+      "title": "Ding Dong! Merrily On High",
+      "number": null,
+      "type": "Carol",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "Ding dong! merrily on high\nIn heav'n the bells are ringing:\nDing dong! verily the sky\nIs riv'n with angel singing."
+        },
+        {
+          "verse": 2,
+          "text": "E'en so here below, below,\nLet steeple bells be swungen,\nAnd “Io, io, io!”\nBy priest and people sungen."
+        },
+        {
+          "verse": 3,
+          "text": "Pray you, dutifully prime\nYour matin chime, ye ringers;\nMay you beautifully rime\nYour evetime song, ye singers."
+        }
+      ],
+      "refrain": "Gloria,\nHosanna in excelsis!\nGloria,\nHosanna in excelsis!"
+    },
+    {
+      "title": "The First Noel",
+      "number": null,
+      "type": "Carol",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "The first Noel the angel did say\nWas to certain poor shepherds in fields as they lay;\nIn fields where they lay keeping their sheep,\nOn a cold winter's night that was so deep."
+        },
+        {
+          "verse": 2,
+          "text": "They looked up and saw a star\nShining in the east, beyond them far;\nAnd to the earth it gave great light,\nAnd so it continued both day and night."
+        },
+        {
+          "verse": 3,
+          "text": "And by the light of that same star\nThree wise men came from country far;\nTo seek for a king was their intent,\nAnd to follow the star wherever it went."
+        },
+        {
+          "verse": 4,
+          "text": "This star drew nigh to the northwest,\nO'er Bethlehem it took its rest;\nAnd there it did both stop and stay,\nRight over the place where Jesus lay."
+        },
+        {
+          "verse": 5,
+          "text": "Then entered in those wise men three,\nFull reverently upon their knee,\nAnd offered there in His presence\nTheir gold, and myrrh, and frankincense."
+        },
+        {
+          "verse": 6,
+          "text": "Then let us all with one accord\nSing praises to our heavenly Lord,\nThat hath made heaven and earth of naught,\nAnd with His blood mankind hath bought."
+        }
+      ],
+      "refrain": "Noel, Noel, Noel, Noel,\nBorn is the King of Israel."
+    },
+    {
+      "title": "O Christmas Tree",
+      "number": null,
+      "type": "Carol",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "O Christmas tree, O Christmas tree,\nHow lovely are thy branches!\nO Christmas tree, O Christmas tree,\nHow lovely are thy branches!\nNot only green when summer's here,\nBut also when 'tis cold and drear.\nO Christmas tree, O Christmas tree,\nHow lovely are thy branches!"
+        },
+        {
+          "verse": 2,
+          "text": "O Christmas tree, O Christmas tree,\nMuch pleasure thou can'st give me;\nO Christmas tree, O Christmas tree,\nMuch pleasure thou can'st give me;\nHow often has the Christmas tree\nAfforded me the greatest glee!\nO Christmas tree, O Christmas tree,\nMuch pleasure thou can'st give me."
+        },
+        {
+          "verse": 3,
+          "text": "O Christmas tree, O Christmas tree,\nThy candles shine so brightly!\nO Christmas tree, O Christmas tree,\nThy candles shine so brightly!\nFrom base to summit, gay and bright,\nThere's only splendor for the sight.\nO Christmas tree, O Christmas tree,\nThy candles shine so brightly!"
+        }
+      ]
+    },
+    {
+      "title": "We Three Kings Of Orient Are",
+      "number": null,
+      "type": "Carol",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "We three kings of Orient are;\nBearing gifts we traverse afar,\nField and fountain, moor and mountain,\nFollowing yonder star."
+        },
+        {
+          "verse": 2,
+          "text": "Born a King on Bethlehem's plain,\nGold I bring to crown Him again,\nKing forever, ceasing never,\nOver us all to reign."
+        },
+        {
+          "verse": 3,
+          "text": "Frankincense to offer have I;\nIncense owns a Deity nigh;\nPrayer and praising, all men raising,\nWorship Him, God most high."
+        },
+        {
+          "verse": 4,
+          "text": "Myrrh is mine; its bitter perfume\nBreathes a life of gathering gloom;\nSorrowing, sighing, bleeding, dying,\nSealed in the stone-cold tomb."
+        },
+        {
+          "verse": 5,
+          "text": "Glorious now behold Him arise;\nKing and God and sacrifice;\nAlleluia, Alleluia,\nSounds through the earth and skies."
+        }
+      ],
+      "refrain": "O star of wonder, star of night,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to thy perfect light."
+    },
+    {
+      "title": "We Lift Up Our Eyes To Thee",
+      "number": "12",
+      "type": "hymn",
+      "book": "IOM",
+      "secondaryLanguage": "Yorùbá",
+      "secondaryTitle": "A gboju soke si Ọ",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "We lift up our eyes to Thee,\nAnd our hands and all our hearts,\nLord accept the prayer we make,\nThough unworthy, weak and faint.",
+          "secondaryText": "A gboju soke si Ọ,\nAt’ọwọ, ati ọkan;\nTẹwọgba adura wa,\nB’ o tilẹ ṣe ailera."
+        },
+        {
+          "verse": 2,
+          "text": "Lord grant that we may know Thee,\nMay we all know Thy great name,\nHelp us here to do Thy will,\nAs is done up there in heaven.",
+          "secondaryText": "Oluwa jẹ k’a mọ̀ Ọ,\nJẹ k’a mọ orukọ Rẹ;\nJẹ k’ awa ṣe ifẹ Rẹ,\nBi nwọn ti nṣe li ọrun."
+        },
+        {
+          "verse": 3,
+          "text": "When we sleep, at dead of night,\nGuard us, keep and stand by us,\nAnd when breaks forth morning light,\nLet us wake, and praise Thy Name.",
+          "secondaryText": "Nigbati a sùn l’oru,\nṢọ́ wa, k’o duro tì wa;\nNigbati ilẹ si mọ́,\nK’a ji, k’a f’iyìn fun Ọ. Amin."
+        }
+      ]
     }
   ],
   "summary": {
-    "total_hymns": 115,
+    "total_hymns": 121,
     "sources": [
       "Untitled_presentation.pptx",
       "2nd_Untitled_presentation.pptx",

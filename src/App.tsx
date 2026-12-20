@@ -9,6 +9,7 @@ import {
   LiturgyDisplay,
   QuickDisplay,
   QuickActions,
+  WelcomeDisplay,
   OBSOverlay,
   sendToOBSOverlay,
   OBSStandalone,
@@ -40,6 +41,7 @@ import { useCursorAutoHide } from './hooks/useCursorAutoHide';
 import { usePresentationWindow } from './hooks/usePresentationWindow';
 import { themes, getThemeById, getThemeCSSVariables, type Theme } from './config/themes';
 import { ThemeAnimation } from './animations';
+import { loadWelcomeEdits, saveWelcomeEdits, welcomeText, type WelcomeText } from './config/welcome';
 import type { LiturgyItem } from './data/liturgy';
 
 type ContentMode = 'scripture' | 'hymn' | 'liturgy' | 'quick';
@@ -56,7 +58,7 @@ function hymnCaption(hymn: Hymn): string {
   const heading = hymnHeading(hymn);
   return heading ? `${heading} - ${hymn.title}` : hymn.title;
 }
-type AppView = 'search' | 'display';
+type AppView = 'search' | 'display' | 'welcome';
 
 function App() {
   // Check URL parameters for special modes
@@ -153,11 +155,25 @@ function App() {
   // Hymn manager state
   const [showHymnManager, setShowHymnManager] = useState(false);
 
+  // Welcome screen: the operator's wording where they set it, the theme's otherwise
+  const [welcomeEdits, setWelcomeEdits] = useState<Partial<WelcomeText>>(loadWelcomeEdits);
+  const welcome = welcomeText(welcomeEdits, currentTheme);
+
+  const handleWelcomeEdit = (edits: Partial<WelcomeText>) => {
+    setWelcomeEdits(edits);
+    saveWelcomeEdits(edits);
+  };
+
+  const handleShowWelcome = () => {
+    setError(null);
+    setView('welcome');
+  };
+
   // Projection history
   const { history, addToHistory, clearHistory } = useProjectionHistory();
 
   const { isFullscreen, toggleFullscreen, exitFullscreen, hasExternalDisplay } = useFullscreen();
-  const { isCursorHidden } = useCursorAutoHide(isFullscreen && view === 'display', 2000);
+  const { isCursorHidden } = useCursorAutoHide(isFullscreen && view !== 'search', 2000);
   const { isWindowOpen, openPresentationWindow, closePresentationWindow, sendToPresentation } = usePresentationWindow();
 
   // Apply theme CSS variables
@@ -492,13 +508,13 @@ function App() {
   const handleEscape = useCallback(() => {
     if (isFullscreen) {
       exitFullscreen();
-    } else if (view === 'display') {
+    } else if (view !== 'search') {
       setView('search');
     }
   }, [isFullscreen, exitFullscreen, view]);
 
   const handleSearchFocus = useCallback(() => {
-    if (view === 'display') {
+    if (view !== 'search') {
       handleNewSearch();
     }
   }, [view, handleNewSearch]);
@@ -574,12 +590,18 @@ function App() {
         });
       }
     } else {
-      sendToPresentation({ type: null, data: null, theme: themeData });
+      // Nothing up: the projector holds the welcome screen
+      sendToPresentation({
+        type: null,
+        data: null,
+        theme: themeData,
+        welcome: { top: welcome.top, heading: welcome.heading, bottom: welcome.bottom },
+      });
     }
   }, [
     isWindowOpen, view, contentMode, currentVerse, currentHymn, currentHymnDisplayItem,
     hymnDisplayIndex, hymnTotalItems, currentLiturgy, quickContent, quickContentType,
-    currentTheme, sendToPresentation,
+    currentTheme, sendToPresentation, welcome.top, welcome.heading, welcome.bottom,
     // re-sync so the projection window picks up a text-size change
     displayScale
   ]);
@@ -668,7 +690,7 @@ function App() {
   useKeyboardShortcuts({
     onNext: view === 'display' ? handleNext : undefined,
     onPrevious: view === 'display' ? handlePrevious : undefined,
-    onFullscreen: view === 'display' ? toggleFullscreen : undefined,
+    onFullscreen: view !== 'search' ? toggleFullscreen : undefined,
     onEscape: handleEscape,
     onSearch: handleSearchFocus,
     onIncreaseFont: view === 'display' ? () => adjustDisplayScale(DISPLAY_SCALE_STEP) : undefined,
@@ -856,6 +878,7 @@ function App() {
                 onVideoContent={handleVideoContent}
                 onImageContent={handleImageContent}
                 onTextContent={handleTextContent}
+                onShowWelcome={handleShowWelcome}
               />
             </div>
           </div>
@@ -893,6 +916,16 @@ function App() {
             onClear={clearHistory}
           />
         </div>
+      ) : view === 'welcome' ? (
+        <WelcomeDisplay
+          text={welcome}
+          edits={welcomeEdits}
+          isFullscreen={isFullscreen}
+          isCursorHidden={isCursorHidden}
+          onToggleFullscreen={toggleFullscreen}
+          onClose={handleNewSearch}
+          onEdit={handleWelcomeEdit}
+        />
       ) : contentMode === 'scripture' && currentVerse ? (
         <VerseDisplay
           key={`${currentVerse.book}-${currentVerse.chapter}-${currentVerse.verse}`}
