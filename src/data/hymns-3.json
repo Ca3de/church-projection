@@ -3024,24 +3024,24 @@
       ]
     },
     {
-      "title": "Ding Dong! Merrily On High",
+      "title": "Ding Dong Merrily On High",
       "number": null,
       "type": "Carol",
       "verses": [
         {
           "verse": 1,
-          "text": "Ding dong! merrily on high\nIn heav'n the bells are ringing:\nDing dong! verily the sky\nIs riv'n with angel singing."
+          "text": "Ding dong, merrily on high!\nIn heav’n the bells are ringing;\nding dong, verily the sky\nis riv’n with angel singing."
         },
         {
           "verse": 2,
-          "text": "E'en so here below, below,\nLet steeple bells be swungen,\nAnd “Io, io, io!”\nBy priest and people sungen."
+          "text": "E'en so here below, below,\nlet steeple bells be swungen,\nAnd io, io, io,\nby priest and people sungen."
         },
         {
           "verse": 3,
-          "text": "Pray you, dutifully prime\nYour matin chime, ye ringers;\nMay you beautifully rime\nYour evetime song, ye singers."
+          "text": "Pray ye dutifully prime\nyour matin chime, ye ringers;\nmay ye beautifully rhyme\nyour evetime song, ye singers."
         }
       ],
-      "refrain": "Gloria,\nHosanna in excelsis!\nGloria,\nHosanna in excelsis!"
+      "refrain": "Gloria, hosannah in excelsis!\nGloria, hosannah in excelsis!"
     },
     {
       "title": "The First Noel",
@@ -3050,11 +3050,11 @@
       "verses": [
         {
           "verse": 1,
-          "text": "The first Noel the angel did say\nWas to certain poor shepherds in fields as they lay;\nIn fields where they lay keeping their sheep,\nOn a cold winter's night that was so deep."
+          "text": "The first Noel the angel did say\nWas to certain poor shepherds in fields as they lay;\nIn fields where they lay tending their sheep,\nOn a cold winter’s night that was so deep."
         },
         {
           "verse": 2,
-          "text": "They looked up and saw a star\nShining in the east, beyond them far;\nAnd to the earth it gave great light,\nAnd so it continued both day and night."
+          "text": "They lookèd up and saw a star\nShining in the east, beyond them far;\nAnd to the earth it gave great light,\nAnd so it continued both day and night."
         },
         {
           "verse": 3,
@@ -3062,15 +3062,27 @@
         },
         {
           "verse": 4,
-          "text": "This star drew nigh to the northwest,\nO'er Bethlehem it took its rest;\nAnd there it did both stop and stay,\nRight over the place where Jesus lay."
+          "text": "This star drew nigh to the northwest,\nOver Bethlehem it took its rest;\nAnd there it did both stop and stay,\nRight over the place where Jesus lay."
         },
         {
           "verse": 5,
-          "text": "Then entered in those wise men three,\nFull reverently upon their knee,\nAnd offered there in His presence\nTheir gold, and myrrh, and frankincense."
+          "text": "Then did they know assuredly\nWithin that house the King did lie;\nOne entered it them for to see,\nAnd found the Babe in poverty."
         },
         {
           "verse": 6,
-          "text": "Then let us all with one accord\nSing praises to our heavenly Lord,\nThat hath made heaven and earth of naught,\nAnd with His blood mankind hath bought."
+          "text": "Then entered in those wise men three,\nFull reverently upon the knee,\nAnd offered there, in His presence,\nTheir gold and myrrh and frankincense."
+        },
+        {
+          "verse": 7,
+          "text": "Between an ox stall and an ass,\nThis Child truly there He was;\nFor want of clothing they did Him lay\nAll in a manger, among the hay."
+        },
+        {
+          "verse": 8,
+          "text": "Then let us all with one accord\nSing praises to our heav’nly Lord;\nThat hath made Heav’n and earth of naught,\nAnd with His blood mankind hath bought."
+        },
+        {
+          "verse": 9,
+          "text": "If we in our time shall do well,\nWe shall be free from death and hell;\nFor God hath prepared for us all\nA resting place in general."
         }
       ],
       "refrain": "Noel, Noel, Noel, Noel,\nBorn is the King of Israel."
@@ -3101,26 +3113,26 @@
       "verses": [
         {
           "verse": 1,
-          "text": "We three kings of Orient are;\nBearing gifts we traverse afar,\nField and fountain, moor and mountain,\nFollowing yonder star."
+          "text": "We three kings of Orient are;\nbearing gifts we traverse afar,\nfield and fountain, moor and mountain,\nfollowing yonder star."
         },
         {
           "verse": 2,
-          "text": "Born a King on Bethlehem's plain,\nGold I bring to crown Him again,\nKing forever, ceasing never,\nOver us all to reign."
+          "text": "Born a King on Bethlehem's plain,\ngold I bring to crown him again,\nKing forever, ceasing never,\nover us all to reign."
         },
         {
           "verse": 3,
-          "text": "Frankincense to offer have I;\nIncense owns a Deity nigh;\nPrayer and praising, all men raising,\nWorship Him, God most high."
+          "text": "Frankincense to offer have I;\nincense owns a Deity nigh;\nprayer and praising, voices raising,\nworshiping God on high."
         },
         {
           "verse": 4,
-          "text": "Myrrh is mine; its bitter perfume\nBreathes a life of gathering gloom;\nSorrowing, sighing, bleeding, dying,\nSealed in the stone-cold tomb."
+          "text": "Myrrh is mine; its bitter perfume\nbreathes a life of gathering gloom;\nsorrowing, sighing, bleeding, dying,\nsealed in the stone-cold tomb."
         },
         {
           "verse": 5,
-          "text": "Glorious now behold Him arise;\nKing and God and sacrifice;\nAlleluia, Alleluia,\nSounds through the earth and skies."
+          "text": "Glorious now behold him arise;\nKing and God and sacrifice:\nAlleluia, Alleluia,\nsounds through the earth and skies."
         }
       ],
-      "refrain": "O star of wonder, star of night,\nStar with royal beauty bright,\nWestward leading, still proceeding,\nGuide us to thy perfect light."
+      "refrain": "O star of wonder, star of light,\nstar with royal beauty bright,\nwestward leading, still proceeding,\nguide us to thy perfect light."
     },
     {
       "title": "We Lift Up Our Eyes To Thee",
@@ -3146,10 +3158,45 @@
           "secondaryText": "Nigbati a sùn l’oru,\nṢọ́ wa, k’o duro tì wa;\nNigbati ilẹ si mọ́,\nK’a ji, k’a f’iyìn fun Ọ. Amin."
         }
       ]
+    },
+    {
+      "title": "Odun Yi A Y’abo",
+      "number": null,
+      "type": "Carol",
+      "verses": [
+        {
+          "verse": 1,
+          "text": "Odun, Odun yi a y’abo\nOdun, Odun yi a sanre fun wa\nOdun, Odun yi a mi rin gidi\nPeregede la o ye (2x)"
+        },
+        {
+          "verse": 2,
+          "text": "Olorun ma je ka toro je\nOlorun ma je ka toro mu\nOlorun ma je ka gba’win eba\nPeregede la o ye"
+        },
+        {
+          "verse": 3,
+          "text": "Yeee ooo (2x)\nPeregede la o ye o (2x)\nOdun, Odun yi a y’abo\nOdun, Odun yi a sanre fun wa\nOdun, Odun yi a mi rin gidi\nPeregede la o ye"
+        },
+        {
+          "verse": 4,
+          "text": "Olorun ma je ka r’iku Oko\nOlorun ma je ka r’iku Aya\nOlorun ma je ka r’iku Omo\nOlorun ma je ka w’ewu ofo\nPeregede la o ye"
+        },
+        {
+          "verse": 5,
+          "text": "Yeee oooo (2x)\nPeregede la o ye (2x)\nOdun, Odun yi a y’abo\nOdun, Odun yi a sanre fun wa\nOdun, Odun yi a mi rin gidi\nPeregede la o ye (2x)"
+        },
+        {
+          "verse": 6,
+          "text": "Eni lo k’eko a yege\nOnise oba a se rere\nEni lo s’oja a s’owo jere\nPeregede la o ye o"
+        },
+        {
+          "verse": 7,
+          "text": "Yeee ooo (2x)\nPeregede la o ye o (2x)\nOdun, Odun yi a y’abo\nOdun, Odun yi a sanre fun wa\nOdun, Odun yi a mi rin gidi\nPeregede la o ye (4x)"
+        }
+      ]
     }
   ],
   "summary": {
-    "total_hymns": 121,
+    "total_hymns": 122,
     "sources": [
       "Untitled_presentation.pptx",
       "2nd_Untitled_presentation.pptx",
