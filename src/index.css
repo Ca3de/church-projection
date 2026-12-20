@@ -599,6 +599,37 @@
     color: var(--theme-accent);
   }
 
+  /* ─────────────────────────────────────────────
+     WELCOME SCREEN — left up before the service and between items
+     ───────────────────────────────────────────── */
+
+  .welcome-top {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: clamp(0.7rem, 1.35vw, 1.9rem);
+    font-weight: 500;
+    letter-spacing: 0.34em;
+    text-indent: 0.34em;
+    text-transform: uppercase;
+    color: var(--theme-accent);
+  }
+
+  .welcome-heading {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(2.6rem, 7.2vw, 10rem);
+    font-weight: 500;
+    line-height: 1.04;
+    color: var(--ink-100);
+    text-wrap: balance;
+    text-shadow: 0 2px 30px rgba(0, 0, 0, 0.45);
+  }
+
+  .welcome-bottom {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: clamp(1.15rem, 2.5vw, 3.4rem);
+    color: var(--ink-80);
+  }
+
   /* Small keycap */
   .kbd {
     display: inline-flex;

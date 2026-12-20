@@ -1,17 +1,14 @@
 import { useState, useCallback, useEffect, useRef } from 'react';
 import type { AnimationIntensity, AnimationType } from '../animations/types';
-import { startHarvestScene, type HarvestPalette, type HarvestScene } from '../animations/harvestScene';
-
-// The harvest scenes are plain canvas code, so they can play in this window too
-const WINDOW_SCENES: Partial<Record<NonNullable<AnimationType>, HarvestPalette>> = {
-  harvest: 'gold',
-  'harvest-fields': 'fields',
-};
+import { CANVAS_SCENES, type Scene } from '../animations/scenes';
+import type { WelcomeText } from '../config/welcome';
 
 export interface PresentationState {
   type: 'scripture' | 'hymn' | 'liturgy' | 'quick' | null;
   data: unknown;
   theme: unknown;
+  /** Shown while `type` is null, in place of the waiting message */
+  welcome?: WelcomeText;
 }
 
 // Everything rendered into the projection window goes through innerHTML, and
@@ -26,13 +23,13 @@ export function usePresentationWindow() {
   const [presentationWindow, setPresentationWindow] = useState<Window | null>(null);
   const [isWindowOpen, setIsWindowOpen] = useState(false);
   const stateRef = useRef<PresentationState>({ type: null, data: null, theme: null });
-  const sceneRef = useRef<{ win: Window; key: string; scene: HarvestScene } | null>(null);
+  const sceneRef = useRef<{ win: Window; key: string; scene: Scene } | null>(null);
 
   // Start, swap or stop the theme's scene behind the projected text
   const syncScene = useCallback((win: Window, animation: AnimationType | undefined, intensity: AnimationIntensity = 'normal') => {
-    const palette = animation ? WINDOW_SCENES[animation] : undefined;
+    const start = animation ? CANVAS_SCENES[animation] : undefined;
     const reduceMotion = win.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const key = palette && !reduceMotion ? `${palette}:${intensity}` : '';
+    const key = start && !reduceMotion ? `${animation}:${intensity}` : '';
     const current = sceneRef.current;
     if (current?.win === win && current.key === key) return;
 
@@ -41,7 +38,7 @@ export function usePresentationWindow() {
       current.win.document.getElementById('theme-scene')?.remove();
     }
     sceneRef.current = null;
-    if (!palette || !key) return;
+    if (!start || !key) return;
 
     const canvas = win.document.createElement('canvas');
     canvas.id = 'theme-scene';
@@ -49,7 +46,7 @@ export function usePresentationWindow() {
     // Below the text but above the page background
     canvas.style.cssText = 'position: fixed; inset: 0; z-index: -1; pointer-events: none;';
     win.document.body.prepend(canvas);
-    sceneRef.current = { win, key, scene: startHarvestScene(canvas, { palette, intensity }) };
+    sceneRef.current = { win, key, scene: start(canvas, { intensity }) };
   }, []);
 
   // Check if window is still open
@@ -93,6 +90,7 @@ export function usePresentationWindow() {
           <meta charset="UTF-8">
           <meta name="viewport" content="width=device-width, initial-scale=1.0">
           <title>Church Projection - Presentation</title>
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Cormorant+Garamond:ital,wght@0,500;1,400&display=swap">
           <style>
             * {
               margin: 0;
@@ -214,6 +212,62 @@ export function usePresentationWindow() {
               padding-bottom: 1vh;
               opacity: 0.7;
               flex-shrink: 0;
+            }
+            .welcome-mark {
+              height: clamp(2rem, 6vh, 5rem);
+              margin-bottom: 3vh;
+              opacity: 0.6;
+            }
+            .welcome-top {
+              font-family: 'Cinzel', Georgia, serif;
+              font-size: clamp(0.8rem, 1.45vw, 2.2rem);
+              font-weight: 500;
+              letter-spacing: 0.34em;
+              text-indent: 0.34em;
+              text-transform: uppercase;
+              color: var(--accent, #fbbf24);
+              margin-bottom: 3vh;
+            }
+            .welcome-heading {
+              font-family: 'Cormorant Garamond', Georgia, serif;
+              font-size: clamp(2.6rem, 7.6vw, 12rem);
+              font-weight: 500;
+              line-height: 1.04;
+              max-width: 90vw;
+              text-wrap: balance;
+              text-shadow: 0 2px 30px rgba(0, 0, 0, 0.45);
+            }
+            .welcome-rule {
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              gap: 1vw;
+              margin-top: 3.6vh;
+            }
+            .welcome-rule::before,
+            .welcome-rule::after {
+              content: '';
+              width: 7vw;
+              height: 1px;
+              background: linear-gradient(90deg, transparent, var(--accent, #fbbf24));
+              opacity: 0.5;
+            }
+            .welcome-rule::after {
+              transform: scaleX(-1);
+            }
+            .welcome-rule i {
+              width: max(4px, 0.42vw);
+              height: max(4px, 0.42vw);
+              background: var(--accent, #fbbf24);
+              opacity: 0.65;
+              transform: rotate(45deg);
+            }
+            .welcome-bottom {
+              font-family: 'Cormorant Garamond', Georgia, serif;
+              font-style: italic;
+              font-size: clamp(1.2rem, 2.6vw, 4rem);
+              color: rgba(255, 255, 255, 0.78);
+              margin-top: 2.8vh;
             }
             .fullscreen-hint {
               position: fixed;
@@ -405,11 +459,24 @@ export function usePresentationWindow() {
         }
         break;
       }
-      default:
-        root.innerHTML = `
+      default: {
+        const welcome = state.welcome;
+        root.innerHTML = welcome
+          ? `
+          <svg class="welcome-mark" viewBox="0 0 26 34" fill="none" aria-hidden="true">
+            <path d="M13 1.5 L13 32.5 M3.5 11 L22.5 11" stroke="var(--accent, #fbbf24)" stroke-width="1" stroke-linecap="round" />
+            <path d="M13 5.2 l2.2 2.2 -2.2 2.2 -2.2 -2.2 Z" fill="var(--accent, #fbbf24)" opacity="0.9" />
+          </svg>
+          ${welcome.top ? `<p class="welcome-top">${esc(welcome.top)}</p>` : ''}
+          <h1 class="welcome-heading">${esc(welcome.heading)}</h1>
+          <div class="welcome-rule" aria-hidden="true"><i></i></div>
+          ${welcome.bottom ? `<p class="welcome-bottom">${esc(welcome.bottom)}</p>` : ''}
+        `
+          : `
           <p class="waiting-message">Waiting for content...</p>
           <p class="waiting-hint">Display content from the control window</p>
         `;
+      }
     }
   }, [presentationWindow, syncScene]);
 

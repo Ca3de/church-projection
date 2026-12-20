@@ -7,9 +7,10 @@ interface QuickActionsProps {
   onVideoContent: (url: string) => void;
   onImageContent: (url: string) => void;
   onTextContent: (text: string) => void;
+  onShowWelcome: () => void;
 }
 
-export function QuickActions({ onSelectLiturgy, onPasteContent, onVideoContent, onImageContent, onTextContent }: QuickActionsProps) {
+export function QuickActions({ onSelectLiturgy, onPasteContent, onVideoContent, onImageContent, onTextContent, onShowWelcome }: QuickActionsProps) {
   const [mediaUrl, setMediaUrl] = useState('');
   const [showUrlInput, setShowUrlInput] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -111,6 +112,18 @@ export function QuickActions({ onSelectLiturgy, onPasteContent, onVideoContent, 
       </div>
 
       <div className="flex items-center justify-center flex-wrap gap-x-1">
+        <button
+          onClick={onShowWelcome}
+          className="relative px-3.5 py-3 font-sans text-[13px] transition-colors duration-300"
+          style={{ color: 'var(--ink-60)' }}
+          onMouseEnter={lift}
+          onMouseLeave={settle}
+          title="A title screen to leave up before the service and between items"
+        >
+          Welcome screen
+          <i aria-hidden="true" style={ruleStyle} />
+        </button>
+
         <button
           onClick={onPasteContent}
           className="relative px-3.5 py-3 font-sans text-[13px] transition-colors duration-300"
